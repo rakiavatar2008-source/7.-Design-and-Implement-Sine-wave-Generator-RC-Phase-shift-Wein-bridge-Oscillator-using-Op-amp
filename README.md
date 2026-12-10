@@ -77,7 +77,22 @@ Rf = 15K *2=30KΩ
 <img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/54126100-1fa1-4404-a94e-e020a043b3e1" />
 
   ** GRAPH:**
-  ![Uploading image.png…]()
+ <img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/5283800e-4602-4016-9a4a-f7077f395a58" />
+
+  **WEIN BRIDGE OSCILLATOR:**
+  **CIRCUIT DIAGRAM**
+
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/d62f1811-677a-4f05-8683-b03eb237dff9" />
+  **MODEL GRAPH:**
+
+<img width="1600" height="704" alt="image" src="https://github.com/user-attachments/assets/8f8f956d-3dab-4597-a96a-493e8146e537" />
+
+  **TABULATION:**
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/e2ec47c8-d174-4e51-a883-0d03b3127697" />
+
+ **GRAPH:**
+<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/4c9409e6-8582-43f4-a6a5-9aea5f608ec6" />
+
 
 
 **RESULT:**
