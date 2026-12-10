@@ -64,34 +64,24 @@ Rf = 15K *2=30KΩ
 
 
   **CIRCUIT DIAGRAM**
-<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/b28409a4-e42f-473e-b199-cbbb85bc3c42" />
+
+<img width="1600" height="1301" alt="image" src="https://github.com/user-attachments/assets/968b158a-5d49-466d-936f-2610d800dac4" />
+
+<img width="1600" height="1180" alt="image" src="https://github.com/user-attachments/assets/c7197189-c34b-4e92-aae3-6e2bcc2084cf" />
 
 
   **MODEL GRAPH:**
-<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/0a637c38-12ee-47db-b907-5b36c09b0eb7" />
+
+<img width="1600" height="959" alt="image" src="https://github.com/user-attachments/assets/a8d62df0-8f4f-45fc-a552-4ff4fae3007f" />
+GRAPH
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/99ee9e61-3849-4121-b876-bba4112b8c39" />
 
 
   **TABULATION:**
  
+<img width="1600" height="536" alt="image" src="https://github.com/user-attachments/assets/ff2496d5-f169-4089-8e4a-ee0d1600da82" />
 
-<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/54126100-1fa1-4404-a94e-e020a043b3e1" />
-
-  ** GRAPH:**
- <img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/5283800e-4602-4016-9a4a-f7077f395a58" />
-
-  **WEIN BRIDGE OSCILLATOR:**
-  **CIRCUIT DIAGRAM**
-
-<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/d62f1811-677a-4f05-8683-b03eb237dff9" />
-  **MODEL GRAPH:**
-
-<img width="1600" height="704" alt="image" src="https://github.com/user-attachments/assets/8f8f956d-3dab-4597-a96a-493e8146e537" />
-
-  **TABULATION:**
-<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/e2ec47c8-d174-4e51-a883-0d03b3127697" />
-
- **GRAPH:**
-<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/4c9409e6-8582-43f4-a6a5-9aea5f608ec6" />
+<img width="1301" height="401" alt="image" src="https://github.com/user-attachments/assets/d42bd9b8-4804-48c2-87dd-852026659539" />
 
 
 
